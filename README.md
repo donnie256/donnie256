@@ -8,7 +8,6 @@ I'm a computer science student at the University of South Dakota, graduating in 
 | --- | --- |
 | [Ownr](https://propertyownr.com) | Property management SaaS serving 60+ users across two markets. Built with Next.js, Express, and PostgreSQL, including transactional rent accounting and AI-assisted workflows. |
 | [Flexed](https://github.com/donnie256/flexed) | Campus dining-dollar transfer and budgeting prototype with an Express API and PostgreSQL transactions. |
-| [Rare Answers](https://github.com/donnie256/rare-answers) | Full-stack daily trivia game using React, Supabase, PostgreSQL, and AI-generated question packs. |
 | [SmartComplete](https://github.com/donnie256/SmartComplete) | Chrome extension for context-aware AI autocomplete. |
 | [SimBot](https://github.com/donnie256/SimBot) | Python/FastAPI chatbot with a LangGraph agent that sends emails through Gmail. |
 
