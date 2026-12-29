@@ -10,7 +10,7 @@ I'm a computer science student at the University of South Dakota, graduating in 
 | [Flexed](https://github.com/donnie256/flexed) | Campus dining-dollar transfer and budgeting prototype with an Express API and PostgreSQL transactions. |
 | [Rare Answers](https://github.com/donnie256/rare-answers) | Full-stack daily trivia game using React, Supabase, PostgreSQL, and AI-generated question packs. |
 | [SmartComplete](https://github.com/donnie256/SmartComplete) | Chrome extension for context-aware AI autocomplete. |
-| SimBot | Python/FastAPI chatbot with a LangGraph agent that sends emails through Gmail. |
+| [SimBot](https://github.com/donnie256/SimBot) | Python/FastAPI chatbot with a LangGraph agent that sends emails through Gmail. |
 
 ## Experience
 
